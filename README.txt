@@ -1,1 +1,1 @@
-HTTPSの静的ホスティングに全ファイルを公開してください。Safariで公開URLを開き、共有→ホーム画面に追加。未公開・実機未検証。プレビューからのデータ移行、iCloud同期、永続保存は保証されません。
+Oshi DAYS Ver.0.7a — first incremental test. Same origin and storage keys. Back up before replacing. Portraits use separate IndexedDB. iCloud sync and full calendar/decor features not implemented. Safari testing required.
